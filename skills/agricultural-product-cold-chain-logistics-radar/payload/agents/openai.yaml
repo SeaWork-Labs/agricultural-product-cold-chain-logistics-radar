@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农产品冷链物流招投标商机雷达"
+display_name_en: "Agricultural Product Cold Chain Logistics Radar"
+short_description: "查询农产品冷链运输、仓储及仓配服务商机"
+description: "查询农产品冷链物流招采线索，按品类状态、起讫地、运输模式、温区、车辆仓库能力、预冷分选包装、收发频次、温控追溯、损耗责任、服务期限、验收和金额口径核验，并排除普通常温物流、独立冷库工程、孤立设备车辆采购、餐饮配送、医药冷链和工业品冷链；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-product-cold-chain-logistics-radar 查询农产品冷链物流商机，并保留品类、温区、路线、车辆仓库、仓储配送责任和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天农产品冷链物流项目，先看第1页。"
+  - "查山东果蔬、生鲜农产品和水产品冷链运输及仓配商机。"
+  - "分析近6个月农产品冷链物流中标线索，说明品类、温区、路线、仓储配送责任和金额口径。"
+examples_en:
+  - "Find nationwide agricultural product cold-chain logistics tenders from the past 30 days, starting with page one."
+  - "Find cold-chain transport and warehousing-distribution opportunities for produce, fresh agricultural products and aquatic products in Shandong."
+  - "Analyze six months of agricultural cold-chain awards by product, temperature zone, route, warehousing-distribution responsibility and amount basis."
+interface:
+  display_name: "农产品冷链物流招投标商机雷达"
+  short_description: "查询农产品冷链运输、仓储及仓配服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-product-cold-chain-logistics-radar 查询农产品冷链物流商机。"
